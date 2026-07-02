@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-1c6d4a22.zappy5.app
+https://example.com
 חנות התכשיטים המובילה לצמידים ושרשראות בעיצוב אישי. היכנסי עכשיו לקולקציית התכשיטים החדשה ותמצאי את הפריט שישדרג כל הופעה — משלוח מהיר עד הבית.
 
 ### סיפור הקולקציה
-https://-1c6d4a22.zappy5.app/collection-story
+https://example.com/collection-story
 הצצה נדירה לסיפור שמאחורי כל צמיד ושרשרת בקולקציה. גלי מאין מגיעות ההשראות, איך נבחרים החומרים, ולמה כל פריט הוא יצירת אמנות קטנה ומיוחדת עבורך.
 
 ### מדריך מתנות
-https://-1c6d4a22.zappy5.app/gift-guide
+https://example.com/gift-guide
 מתלבטת מה לקנות? מדריך המתנות שלנו יוביל אותך אל התכשיט האידיאלי לכל אירוע. צמידים עדינים, שרשראות סטייטמנט ועוד — מצאי השראה ותני מתנה בלתי נשכחת.
 
 ### אודות
-https://-1c6d4a22.zappy5.app/about
+https://example.com/about
 אנחנו צמידי מור, מותג תכשיטים שנולד מאהבה אמיתית ליופי ולפרטים הקטנים. הכירי את הסיפור שלנו, הערכים שמובילים אותנו, והמחויבות לאיכות שמגיעה עד אלייך.
 
 ### צור קשר
-https://-1c6d4a22.zappy5.app/contact
+https://example.com/contact
 יש לך שאלה על מידה, התאמה אישית או משלוח? צרי איתנו קשר בקלות ונשמח לעזור. השירות האישי שלנו מחכה לך — כי מגיע לך תכשיט שמתאים בדיוק לך.
 
 ### Products
-https://-1c6d4a22.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - צמידי מור
 
 ### Cart
-https://-1c6d4a22.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-1c6d4a22.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-1c6d4a22.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-1c6d4a22.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-1c6d4a22.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-1c6d4a22.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - צמידי מור
 
 ### Category
-https://-1c6d4a22.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - צמידי מור
 
 ### תודה שפנית אלינו
-https://-1c6d4a22.zappy5.app/thank-you
+https://example.com/thank-you
 צמידי מור - תודה שפנית אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-1c6d4a22.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-1c6d4a22.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-1c6d4a22.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -101,8 +101,8 @@ Jewelry E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-1c6d4a22.zappy5.app/sitemap.xml
-- Robots: https://-1c6d4a22.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-1c6d4a22.zappy5.app/llms-full.txt
-- Products (JSON): https://-1c6d4a22.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-1c6d4a22.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

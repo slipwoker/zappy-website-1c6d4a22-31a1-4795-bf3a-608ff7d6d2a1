@@ -2,13 +2,13 @@
 
 An online jewelry store specializing in bracelets and necklaces. The business focuses on selling handcrafted or curated jewelry pieces directly to customers through an e-commerce platform.
 
-Source: https://-1c6d4a22.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה צמידים ושרשראות בעבודת יד — צמידי מור
 
-URL: https://-1c6d4a22.zappy5.app
+URL: https://example.com
 Description: חנות התכשיטים המובילה לצמידים ושרשראות בעיצוב אישי. היכנסי עכשיו לקולקציית התכשיטים החדשה ותמצאי את הפריט שישדרג כל הופעה — משלוח מהיר עד הבית.
 
 גלה צמידים ושרשראות בעבודת יד — צמידי מור
@@ -456,7 +456,7 @@ Description: חנות התכשיטים המובילה לצמידים ושרשר�
 
 ## מאחורי הקלעים של הקולקציה החדשה — צמידי מור
 
-URL: https://-1c6d4a22.zappy5.app/collection-story
+URL: https://example.com/collection-story
 Description: הצצה נדירה לסיפור שמאחורי כל צמיד ושרשרת בקולקציה. גלי מאין מגיעות ההשראות, איך נבחרים החומרים, ולמה כל פריט הוא יצירת אמנות קטנה ומיוחדת עבורך.
 
 מאחורי הקלעים של הקולקציה החדשה — צמידי מור
@@ -875,7 +875,7 @@ Description: הצצה נדירה לסיפור שמאחורי כל צמיד וש�
 
 ## המתנה המושלמת מחכה לך כאן — צמידי מור
 
-URL: https://-1c6d4a22.zappy5.app/gift-guide
+URL: https://example.com/gift-guide
 Description: מתלבטת מה לקנות? מדריך המתנות שלנו יוביל אותך אל התכשיט האידיאלי לכל אירוע. צמידים עדינים, שרשראות סטייטמנט ועוד — מצאי השראה ותני מתנה בלתי נשכחת.
 
 המתנה המושלמת מחכה לך כאן — צמידי מור
@@ -1287,7 +1287,7 @@ Description: מתלבטת מה לקנות? מדריך המתנות שלנו יו
 
 ## החזון והתשוקה מאחורי צמידי מור — צמידי מור
 
-URL: https://-1c6d4a22.zappy5.app/about
+URL: https://example.com/about
 Description: אנחנו צמידי מור, מותג תכשיטים שנולד מאהבה אמיתית ליופי ולפרטים הקטנים. הכירי את הסיפור שלנו, הערכים שמובילים אותנו, והמחויבות לאיכות שמגיעה עד אלייך.
 
 החזון והתשוקה מאחורי צמידי מור — צמידי מור
@@ -1669,7 +1669,7 @@ Description: אנחנו צמידי מור, מותג תכשיטים שנולד מ
 
 ## בואי נדבר, אנחנו כאן בשבילך — צמידי מור
 
-URL: https://-1c6d4a22.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לך שאלה על מידה, התאמה אישית או משלוח? צרי איתנו קשר בקלות ונשמח לעזור. השירות האישי שלנו מחכה לך — כי מגיע לך תכשיט שמתאים בדיוק לך.
 
 בואי נדבר, אנחנו כאן בשבילך — צמידי מור
@@ -2052,7 +2052,7 @@ Description: יש לך שאלה על מידה, התאמה אישית או משל
 
 ## מוצרים
 
-URL: https://-1c6d4a22.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - צמידי מור
 
 מוצרים - צמידי מור
@@ -2320,7 +2320,7 @@ Description: המוצרים שלנו - צמידי מור
 
 ## עגלת קניות
 
-URL: https://-1c6d4a22.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - צמידי מור
@@ -2564,7 +2564,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-1c6d4a22.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - צמידי מור
@@ -2994,7 +2994,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-1c6d4a22.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - צמידי מור
@@ -3245,7 +3245,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-1c6d4a22.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - צמידי מור
@@ -3651,7 +3651,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-1c6d4a22.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - צמידי מור
@@ -3919,7 +3919,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-1c6d4a22.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - צמידי מור
@@ -4216,7 +4216,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-1c6d4a22.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - צמידי מור
 
 פרטי המוצר - צמידי מור
@@ -4462,7 +4462,7 @@ Description: פרטי המוצר - צמידי מור
 
 ## מוצרים
 
-URL: https://-1c6d4a22.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - צמידי מור
 
 מוצרים - צמידי מור
@@ -4732,7 +4732,7 @@ Description: מוצרים - צמידי מור
 
 ## מדיניות פרטיות
 
-URL: https://-1c6d4a22.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5020,7 +5020,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-1c6d4a22.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5317,7 +5317,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-1c6d4a22.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5633,7 +5633,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-1c6d4a22.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: צמידי מור - תודה שפנית אלינו
 
 תודה שפנית אלינו
